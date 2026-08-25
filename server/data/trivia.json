@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "topic": "Space Wonder",
+    "fact": "One day on Venus is longer than one entire year on Venus! It rotates so slowly that a day takes 243 Earth days.",
+    "icon": "🪐",
+    "category": "science"
+  },
+  {
+    "id": 2,
+    "topic": "Dinosaur Legend",
+    "fact": "The T-Rex had teeth the size of giant bananas (up to 12 inches long) and could crush a car with its jaw bite!",
+    "icon": "🦕",
+    "category": "animals"
+  },
+  {
+    "id": 3,
+    "topic": "Ocean Secret",
+    "fact": "An octopus has three hearts, blue blood, and nine brains—one central brain and one miniature brain in each of its 8 arms!",
+    "icon": "🐙",
+    "category": "animals"
+  },
+  {
+    "id": 4,
+    "topic": "Earth Magic",
+    "fact": "Lightning bolts are 5 times hotter than the surface of the Sun, reaching temperatures of 30,000 kelvins (53,540°F)!",
+    "icon": "⚡",
+    "category": "science"
+  },
+  {
+    "id": 5,
+    "topic": "Cute Creatures",
+    "fact": "Sea otters hold hands while they sleep so they don't drift away from each other in the ocean currents.",
+    "icon": "🦦",
+    "category": "animals"
+  },
+  {
+    "id": 6,
+    "topic": "Math Riddle",
+    "fact": "Did you know that 0 is the only number that cannot be represented in Roman numerals?",
+    "icon": "🔢",
+    "category": "math_coding"
+  },
+  {
+    "id": 7,
+    "topic": "Coding Fun",
+    "fact": "The very first computer bug was an actual real moth trapped inside a giant Harvard Mark II computer in 1947!",
+    "icon": "💻",
+    "category": "math_coding"
+  },
+  {
+    "id": 8,
+    "topic": "Animal Superpower",
+    "fact": "Hummingbirds are the only birds in the world that can fly backwards and upside down!",
+    "icon": "🦜",
+    "category": "animals"
+  }
+]

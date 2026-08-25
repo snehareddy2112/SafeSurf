@@ -1,0 +1,137 @@
+[
+  {
+    "id": "why-sky-blue",
+    "question": "Why is the sky blue instead of purple or green?",
+    "icon": "🌤️",
+    "category": "science",
+    "shortAnswer": "Because sunlight scatters in tiny blue waves!",
+    "fullExplanation": "Light from the Sun looks white, but it is actually a rainbow of colors mixed together! When sunlight reaches Earth's atmosphere, it crashes into tiny gas molecules. Blue light travels in smaller, shorter waves than red and yellow light, so it gets scattered in every direction across the sky like glitter!",
+    "tryThis": "Hold a glass of water up to a flashlight in a dark room with a single drop of milk—watch the water glow pale blue just like the sky!"
+  },
+  {
+    "id": "how-planes-fly",
+    "question": "How do giant heavy airplanes stay up in the sky?",
+    "icon": "✈️",
+    "category": "science",
+    "shortAnswer": "Special wing shapes create an invisible cushion of air called LIFT!",
+    "fullExplanation": "Airplane wings are curved on the top and flat on the bottom (an airfoil shape). As powerful jet engines push the plane forward, air moves faster over the curved top than the bottom. This difference in air pressure pushes the wings upward, lifting thousands of pounds into the clouds!",
+    "tryThis": "Stick your hand flat out of a moving car window (with a grown-up!) and tilt your palm slightly up—feel the wind push your hand into the air!"
+  },
+  {
+    "id": "why-we-dream",
+    "question": "Why do we see dreams when we are fast asleep?",
+    "icon": "💭",
+    "category": "health",
+    "shortAnswer": "Your brain is organizing memories and practicing superpowers!",
+    "fullExplanation": "While your body rests in bed, your brain stays busy like a supercomputer. During REM (Rapid Eye Movement) sleep, your brain replays memories from the day, solves creative puzzles, and files away learning. Dreams are the magical movie shows your brain plays during cleanup time!",
+    "tryThis": "Keep a notebook by your bed and draw your dream first thing when you wake up in the morning!"
+  },
+  {
+    "id": "why-chameleons-color",
+    "question": "How and why do chameleons change their skin color?",
+    "icon": "🦎",
+    "category": "animals",
+    "shortAnswer": "To show their moods and regulate body temperature!",
+    "fullExplanation": "Under a chameleon's outer skin are special crystal cells called iridophores. When the chameleon gets excited, angry, or cold, it expands or relaxes these crystals, changing how light bounces off its skin to show bright green, orange, yellow, or dark brown!",
+    "tryThis": "Look closely at a rainbow prism or bubbles in sunlight to see crystals bending light!"
+  },
+  {
+    "id": "how-fish-breathe",
+    "question": "How do fish breathe underwater without lungs?",
+    "icon": "🐠",
+    "category": "animals",
+    "shortAnswer": "With magical feathery organs called GILLS!",
+    "fullExplanation": "Water contains tiny bubbles of dissolved oxygen. When a fish gulps water through its mouth, it pushes the water over its gills behind its cheeks. The gills work like microscopic sieves that pull oxygen directly into the fish's bloodstream and push water back out!",
+    "tryThis": "Watch an aquarium goldfish gently open and close its gill flaps on each side of its head!"
+  },
+  {
+    "id": "why-stars-twinkle",
+    "question": "Why do stars twinkle like diamonds at night?",
+    "icon": "⭐",
+    "category": "space",
+    "shortAnswer": "Earth's wiggly atmosphere bends starlight on its way to your eyes!",
+    "fullExplanation": "Stars shine with a steady, continuous beam of light. But as that light travels through Earth's atmosphere, it passes through shifting layers of warm and cool air currents. This makes the light ray zig-zag and flicker slightly, creating the twinkling sparkle!",
+    "tryThis": "Look at a coin at the bottom of a pool or tub—when the water ripples, the coin appears to wiggle and dance!"
+  },
+  {
+    "id": "how-cats-land-feet",
+    "question": "How do cats almost always land on their feet?",
+    "icon": "🐱",
+    "category": "animals",
+    "shortAnswer": "A superpower called the Cat Righting Reflex!",
+    "fullExplanation": "Cats have a super flexible spine with no rigid collarbone and an inner ear balance system that tells them which way is up in 1/10th of a second. In mid-air, a cat bends its waist, rotates its front half first, and then whips its back legs around to land like a gymnast!",
+    "tryThis": "Spin around in a swivel chair with your arms out, then pull them in close—you spin much faster, just like a turning cat!"
+  },
+  {
+    "id": "why-ocean-salty",
+    "question": "Why is ocean sea water salty, but rain and rivers are fresh?",
+    "icon": "🌊",
+    "category": "earth",
+    "shortAnswer": "Rain washes minerals and sodium chloride from rocks into the sea!",
+    "fullExplanation": "For billions of years, rain has washed over land rocks, dissolving tiny traces of salt and mineral ions. Rivers carry this water to the oceans. When the hot sun evaporates pure water back into clouds, the salt stays behind in the ocean, making it salty over time!",
+    "tryThis": "Dissolve 1 spoon of salt in warm water in a shallow dish, leave it in the sun for 2 days, and watch the salt crystals reform as water evaporates!"
+  },
+  {
+    "id": "what-makes-popcorn-pop",
+    "question": "What makes little hard kernels pop into fluffy popcorn?",
+    "icon": "🍿",
+    "category": "food",
+    "shortAnswer": "Trapped steam pressure bursts the hard kernel shell inside out!",
+    "fullExplanation": "Inside every hard popcorn kernel is a tiny droplet of water surrounded by hard starch. When heated, the water turns into high-pressure steam. When the pressure reaches 135 pounds per square inch, POP! The hull explodes and the fluffy gelatinized starch cools instantly into white popcorn!",
+    "tryThis": "Listen closely next time you make popcorn—count how many seconds between the fastest pops!"
+  },
+  {
+    "id": "how-birds-migrate",
+    "question": "How do birds know how to fly thousands of miles without getting lost?",
+    "icon": "🦜",
+    "category": "animals",
+    "shortAnswer": "They have built-in magnetic compasses in their eyes and beaks!",
+    "fullExplanation": "Migratory birds use multiple celestial navigation tools: they memorize the position of the Sun during the day, the North Star constellation at night, and possess microscopic magnetic crystals in their eyes and beaks that let them 'see' Earth's invisible magnetic field lines!",
+    "tryThis": "Use a pocket compass to find Magnetic North in your room and imagine flying south for the winter!"
+  },
+  {
+    "id": "why-onions-cry",
+    "question": "Why do onions make grown-ups cry when chopping them?",
+    "icon": "🧅",
+    "category": "food",
+    "shortAnswer": "Onions release a protective gas that creates mild tears in your eyes!",
+    "fullExplanation": "When you slice into an onion, broken cell walls release enzymes that create a volatile sulfur gas called syn-propanethial-S-oxide. When this gas touches the moisture on your eyes, your tear glands flush tears to wash the gas away safely!",
+    "tryThis": "Chill an onion in the fridge before cutting—cold slows down the gas molecules so fewer tears happen!"
+  },
+  {
+    "id": "how-trees-talk",
+    "question": "Do trees talk to each other through the ground?",
+    "icon": "🌳",
+    "category": "nature",
+    "shortAnswer": "Yes! Through an underground fungal internet called the Wood Wide Web!",
+    "fullExplanation": "Deep underground, tree roots connect with vast networks of mushroom threads called mycorrhizal fungi. Trees use these fungal telephone cables to share nutrients with sick neighbor trees, send warning signals about beetle attacks, and care for baby saplings!",
+    "tryThis": "Gently lift fallen damp forest leaves to see the fine white lace of mushroom root threads connecting the soil!"
+  },
+  {
+    "id": "why-zebras-stripes",
+    "question": "Why do zebras have black and white barcode stripes?",
+    "icon": "🦓",
+    "category": "animals",
+    "shortAnswer": "To confuse biting flies and camouflage in a herd!",
+    "fullExplanation": "Scientists discovered that biting horseflies get dizzy and cannot land on high-contrast striped patterns! Also, when a herd of zebras run together from lions, the dazzling stripes blend into an optical illusion called 'motion dazzle', making it hard for predators to target one zebra.",
+    "tryThis": "Draw close black and white stripes on paper and wave it fast in front of your eyes to see the optical illusion shimmer!"
+  },
+  {
+    "id": "how-touchscreens-work",
+    "question": "How does a smartphone or tablet screen know where you touch it?",
+    "icon": "📱",
+    "category": "technology",
+    "shortAnswer": "Your fingers conduct tiny electrical charges that the screen detects!",
+    "fullExplanation": "Touchscreens are made of microscopic transparent electric grid wires. Your human skin naturally conducts electricity. When your finger touches the glass, it draws a tiny bit of electric charge at that exact coordinate. A microchip detects the drop in voltage and tells the app where you pressed!",
+    "tryThis": "Try tapping a touchscreen with a regular plastic pen or dry cloth—it won't work because only conductive fingertips complete the circuit!"
+  },
+  {
+    "id": "why-fireflies-glow",
+    "question": "What makes fireflies and lightning bugs glow in the dark?",
+    "icon": "✨",
+    "category": "nature",
+    "shortAnswer": "A magical 100% efficient cold light called Bioluminescence!",
+    "fullExplanation": "In a firefly's lower abdomen, an organic chemical called luciferin mixes with oxygen, ATP energy, and the enzyme luciferase. This produces a bright neon-green light that gives off zero heat! Fireflies flash their lanterns in special rhythm codes to talk and find friends in summer evenings.",
+    "tryThis": "Snap a glowstick in the dark—watch a safe chemical glow reaction happen right in your hands!"
+  }
+]

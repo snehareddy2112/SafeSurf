@@ -1,0 +1,212 @@
+[
+  {
+    "id": "diy-volcano-experiment",
+    "title": "🌋 The Kitchen Volcano Lab",
+    "subtitle": "Create an erupting lava fountain using safe kitchen science!",
+    "category": "science",
+    "type": "experiment",
+    "readTime": "Interactive Lab (5 mins)",
+    "badge": "🧪 Chemistry Lab",
+    "intro": "Did you know that real volcanoes erupt because hot magma and gases build up massive pressure deep inside the Earth? Today, we will build our very own volcanic eruption using a safe acid-base chemical reaction!",
+    "supplies": [
+      { "name": "Baking Soda (Sodium Bicarbonate)", "icon": "🧂", "amount": "2 Big Tablespoons" },
+      { "name": "Vinegar (Acetic Acid)", "icon": "🍶", "amount": "1/2 Cup" },
+      { "name": "Warm Water & Red Food Color", "icon": "🔴", "amount": "A few drops" },
+      { "name": "Dish Soap (for extra lava foam!)", "icon": "🧼", "amount": "1 Teaspoon" },
+      { "name": "A Small Plastic Bottle or Cup", "icon": "🧪", "amount": "1 Container" }
+    ],
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Set Up Your Volcanic Crater",
+        "description": "Place your plastic bottle in the center of a baking tray or outside in the garden. You can shape playdough or aluminum foil around the bottle to look like a real mountain!",
+        "tip": "Always put a tray underneath so cleanup is super easy!"
+      },
+      {
+        "stepNumber": 2,
+        "title": "Add the Secret Lava Base",
+        "description": "Scoop 2 tablespoons of baking soda into the bottle. Add 1 teaspoon of dish soap and 4 drops of red food coloring to make realistic bright red lava!",
+        "tip": "Dish soap traps the carbon dioxide gas bubbles to make giant foaming lava!"
+      },
+      {
+        "stepNumber": 3,
+        "title": "The Countdown & Eruption!",
+        "description": "Get ready! Slowly pour the vinegar into the bottle and step back. Watch as fizzy carbon dioxide gas builds up instantly and bursts out of the crater as red foamy lava!",
+        "tip": "Watch the bubbles sizzle and hiss!"
+      }
+    ],
+    "scienceFact": "When vinegar (an acid) meets baking soda (a base), they react instantly to produce Carbon Dioxide (CO₂) gas. The gas expands rapidly, creating millions of foamy bubbles that erupt out of the bottle!",
+    "interactiveSimulator": "volcano",
+    "quiz": [
+      {
+        "question": "What gas causes the bubbly foam to erupt?",
+        "options": ["Oxygen", "Carbon Dioxide", "Helium"],
+        "correct": 1
+      },
+      {
+        "question": "What happens when you add dish soap?",
+        "options": ["It makes extra thick lava bubbles", "It changes the color to blue", "It stops the reaction"],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "solar-system-planets-guide",
+    "title": "🪐 Cosmic Journey: Tour the 8 Planets",
+    "subtitle": "Explore blazing stars, icy rings, and giant storm worlds in our Solar System!",
+    "category": "science",
+    "type": "guide",
+    "readTime": "Interactive Cosmos (4 mins)",
+    "badge": "🚀 Space Academy",
+    "intro": "Our Solar System was born 4.6 billion years ago from a giant swirling cloud of dust and gas. At the center is our Sun, orbited by 8 amazing planets!",
+    "planets": [
+      {
+        "name": "Mercury",
+        "icon": "🌑",
+        "facts": "The smallest planet and closest to the Sun. It has no atmosphere, so it is boiling hot on one side (800°F) and freezing cold on the other (-290°F)!"
+      },
+      {
+        "name": "Venus",
+        "icon": "🟡",
+        "facts": "The hottest planet in the Solar System (867°F) with thick yellow clouds made of sulfuric acid that trap heat like a giant greenhouse!"
+      },
+      {
+        "name": "Earth",
+        "icon": "🌍",
+        "facts": "Our home sweet home! The only known planet with liquid water oceans, oxygen air, and millions of living plants and animals."
+      },
+      {
+        "name": "Mars",
+        "icon": "🔴",
+        "facts": "The Red Planet! It gets its rusty color from iron oxide dust. It has giant volcanoes and robotic rovers like Perseverance searching for clues of ancient water."
+      },
+      {
+        "name": "Jupiter",
+        "icon": "🟠",
+        "facts": "The King of the planets! Jupiter is so huge that 1,300 Earths could fit inside it. Its Great Red Spot is a giant hurricane storm that has raged for over 300 years."
+      },
+      {
+        "name": "Saturn",
+        "icon": "🪐",
+        "facts": "Famous for its dazzling wide rings made of billions of pieces of ice, rock, and dust. Saturn is so light that if you had an ocean big enough, it would float!"
+      },
+      {
+        "name": "Uranus",
+        "icon": "🩵",
+        "facts": "An icy cyan planet that rotates sideways like a rolling bowling ball! It has faint rings and freezing methane clouds."
+      },
+      {
+        "name": "Neptune",
+        "icon": "🔵",
+        "facts": "The furthest planet from the Sun. It has supersonic winds blowing over 1,200 miles per hour and supersonic dark storms!"
+      }
+    ],
+    "interactiveSimulator": "solar-system",
+    "quiz": [
+      {
+        "question": "Which planet is famous for its giant ice and rock rings?",
+        "options": ["Mars", "Saturn", "Mercury"],
+        "correct": 1
+      },
+      {
+        "question": "Which planet is the largest in our solar system?",
+        "options": ["Jupiter", "Earth", "Neptune"],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "t-rex-dinosaur-facts",
+    "title": "🦕 Tyrannosaurus Rex: King of Dinosaurs",
+    "subtitle": "Discover how the T-Rex hunted, how sharp its teeth were, and where fossils are found!",
+    "category": "animals",
+    "type": "dossier",
+    "readTime": "Interactive Dino File (4 mins)",
+    "badge": "🦖 Prehistoric Life",
+    "intro": "The Tyrannosaurus Rex lived 68 to 66 million years ago during the Late Cretaceous period in western North America. It was one of the largest land predators ever to walk the Earth!",
+    "stats": {
+      "Length": "40 feet (12 meters) — as long as a school bus!",
+      "Weight": "Over 9 tons (equal to 2 giant elephants)",
+      "Bite Force": "12,800 pounds — strong enough to crush bone to dust!",
+      "Teeth": "Up to 12 inches long with serrated steak-knife edges",
+      "Diet": "Carnivore (hunted Triceratops and Edmontosaurus)"
+    },
+    "funFacts": [
+      "T-Rex had tiny two-fingered arms, but they were super muscular and could lift over 400 pounds!",
+      "Scientists believe T-Rex had excellent binocular vision, smelling senses better than modern bloodhounds, and even fuzzy primitive feathers when it was a baby chick!",
+      "The most complete T-Rex skeleton ever discovered is named 'Sue' and is on display at the Field Museum in Chicago."
+    ],
+    "interactiveSimulator": "fossil-dig",
+    "quiz": [
+      {
+        "question": "How long was a full grown T-Rex?",
+        "options": ["As long as a bicycle", "As long as a school bus (40 feet)", "As long as a football stadium"],
+        "correct": 1
+      },
+      {
+        "question": "What did the T-Rex eat?",
+        "options": ["Tree leaves and berries", "Fish and seaweed", "Meat (Carnivore)"],
+        "correct": 2
+      }
+    ]
+  },
+  {
+    "id": "deep-sea-creatures",
+    "title": "🌊 Deep Ocean: Mysteries of the Midnight Zone",
+    "subtitle": "Dive thousands of feet below into pitch-black waters where glowing sea creatures live!",
+    "category": "animals",
+    "type": "guide",
+    "readTime": "Interactive Explorer (4 mins)",
+    "badge": "🦑 Marine Biology",
+    "intro": "Over 80% of the Earth's ocean remains completely unexplored! As you travel deeper into the ocean, sunlight fades away and the water gets icy cold with massive pressure.",
+    "zones": [
+      { "zone": "Sunlight Zone (0 - 200m)", "desc": "Bright and warm! Home to dolphins, sea turtles, colorful coral reefs, clownfish, and great white sharks." },
+      { "zone": "Twilight Zone (200 - 1,000m)", "desc": "Dim, spooky blue light. Creatures have giant eyes to see in the dark, like the lanternfish and viperfish." },
+      { "zone": "Midnight Zone (1,000 - 4,000m)", "desc": "100% pitch black darkness! 90% of creatures make their own light using a superpower called bioluminescence!" },
+      { "zone": "The Abyss & Trenches (4,000m+)", "desc": "Freezing near 0°C with crushing pressure. Giant squid, dumbo octopuses, and glowing anglerfish rule here." }
+    ],
+    "interactiveSimulator": "deep-sea",
+    "quiz": [
+      {
+        "question": "What is the glow-in-the-dark superpower of deep sea animals called?",
+        "options": ["Photosynthesis", "Bioluminescence", "Electromagnetism"],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "origami-club",
+    "title": "✈️ Origami Magic: Fold the Ultimate Glider",
+    "subtitle": "Learn how to fold high-flying paper planes and jumping frogs step-by-step!",
+    "category": "crafts",
+    "type": "craft",
+    "readTime": "DIY Craft (6 mins)",
+    "badge": "✂️ Paper Craft",
+    "intro": "Origami is the ancient art of paper folding from Japan. With just one rectangular sheet of paper and no scissors or glue, you can create soaring airplanes and jumping frogs!",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "The Valley Fold",
+        "description": "Take a standard sheet of paper and fold it in half lengthwise (hot dog style), then unfold it to make a strong center crease line."
+      },
+      {
+        "stepNumber": 2,
+        "title": "Fold the Top Corners",
+        "description": "Fold both top corners down toward the center crease line to form a crisp triangle point at the top."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Fold the Wings",
+        "description": "Fold the paper in half along the center crease, then fold both side wings down about 1 inch from the bottom edge. Add slight upward bends at the wingtips for extra lift!"
+      }
+    ],
+    "interactiveSimulator": "origami",
+    "quiz": [
+      {
+        "question": "What country did the art of Origami originate from?",
+        "options": ["Japan", "France", "Egypt"],
+        "correct": 0
+      }
+    ]
+  }
+]

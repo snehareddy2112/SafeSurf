@@ -1,0 +1,82 @@
+[
+  {
+    "id": "cartoons",
+    "name": "Shows & Cartoons",
+    "icon": "📺",
+    "color": "#FF4B72",
+    "bgColor": "#FFE6EC",
+    "ageGroups": ["preschool", "younger", "older"],
+    "description": "Fun, safe, and exciting episodes, characters, and animated adventures.",
+    "tags": ["bluey", "paw patrol", "peppa pig", "pokemon", "spongebob", "disney", "superheroes", "looney tunes", "numberblocks"]
+  },
+  {
+    "id": "science",
+    "name": "Science & Space",
+    "icon": "🚀",
+    "color": "#7952FC",
+    "bgColor": "#EFEAFF",
+    "ageGroups": ["preschool", "younger", "older"],
+    "description": "Explore galaxies, explosive volcano experiments, black holes, and nature.",
+    "tags": ["space", "planets", "solar system", "volcanoes", "experiments", "weather", "physics", "nasa", "biology", "earth"]
+  },
+  {
+    "id": "animals",
+    "name": "Animals & Dinosaurs",
+    "icon": "🦕",
+    "color": "#00C389",
+    "bgColor": "#E0FAF1",
+    "ageGroups": ["preschool", "younger", "older"],
+    "description": "Fierce T-Rex fossils, ocean sea turtles, jungle safari cats, and cute pets.",
+    "tags": ["dinosaurs", "t-rex", "animals", "wildlife", "safari", "ocean", "sharks", "whales", "dogs", "cats", "birds"]
+  },
+  {
+    "id": "math_coding",
+    "name": "Math & Coding",
+    "icon": "💻",
+    "color": "#3B82F6",
+    "bgColor": "#E1EFFF",
+    "ageGroups": ["younger", "older"],
+    "description": "Level up your brain with Scratch coding games, number puzzles, and cool math.",
+    "tags": ["coding", "scratch", "math", "numbers", "puzzles", "logic", "cool math", "fractions", "geometry", "python"]
+  },
+  {
+    "id": "crafts",
+    "name": "Arts & Crafts",
+    "icon": "🎨",
+    "color": "#FF8A00",
+    "bgColor": "#FFF2E2",
+    "ageGroups": ["preschool", "younger", "older"],
+    "description": "Learn step-by-step drawing, origami magic, colorful DIY projects, and slime recipes.",
+    "tags": ["drawing", "crafts", "origami", "painting", "diy", "slime", "coloring", "paper crafts", "art"]
+  },
+  {
+    "id": "stories",
+    "name": "Stories & Books",
+    "icon": "📚",
+    "color": "#9C27B0",
+    "bgColor": "#F5E6FB",
+    "ageGroups": ["preschool", "younger", "older"],
+    "description": "Magical bedtime tales, Aesop fables, audio storybooks, and comic strips.",
+    "tags": ["stories", "fairy tales", "bedtime", "fables", "books", "reading", "audiobooks", "adventure", "myths"]
+  },
+  {
+    "id": "music",
+    "name": "Music & Rhymes",
+    "icon": "🎵",
+    "color": "#E91E63",
+    "bgColor": "#FCE4EC",
+    "ageGroups": ["preschool", "younger"],
+    "description": "Sing along to upbeat nursery rhymes, dance challenges, and lullabies.",
+    "tags": ["music", "rhymes", "nursery rhymes", "songs", "baby shark", "dance", "instruments", "lullabies", "cocomelon"]
+  },
+  {
+    "id": "games",
+    "name": "Games & Puzzles",
+    "icon": "🧩",
+    "color": "#00B4D8",
+    "bgColor": "#E0F7FA",
+    "ageGroups": ["younger", "older"],
+    "description": "Safe, family-friendly brain teasers, trivia quizzes, and builder challenges.",
+    "tags": ["games", "puzzles", "minecraft", "roblox", "brain teasers", "riddles", "trivia", "mazes", "memory games"]
+  }
+]

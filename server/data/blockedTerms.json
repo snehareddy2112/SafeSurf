@@ -1,0 +1,68 @@
+{
+  "leetspeakMap": {
+    "@": "a", "4": "a", "^": "a",
+    "8": "b", "13": "b",
+    "(": "c", "<": "c", "{": "c",
+    "3": "e", "€": "e",
+    "6": "g", "9": "g",
+    "#": "h",
+    "1": "i", "!": "i", "|": "i",
+    "0": "o", "()": "o",
+    "5": "s", "$": "s", "z": "s",
+    "7": "t", "+": "t",
+    "v": "u", "\\/": "v",
+    "vv": "w", "\\/\\/": "w"
+  },
+  "blockedCategories": {
+    "adult_and_explicit": [
+      "porn", "porno", "pornography", "xxx", "sex", "sexy", "nude", "nudity", "naked",
+      "erotic", "nsfw", "hentai", "camgirl", "onlyfans", "stripper", "stripclub",
+      "boobs", "breast", "penis", "vagina", "dick", "cock", "pussy", "tits", "milf",
+      "dildo", "condom", "ejaculation", "orgasm", "fetish", "bdsm", "masturbat",
+      "blowjob", "handjob", "anal", "threesome", "escort", "adult dating", "horny",
+      "lust", "playboy", "redtube", "brazzers", "xvideos", "pornhub", "xhamster"
+    ],
+    "violence_and_harm": [
+      "kill", "murder", "suicide", "hang yourself", "cut wrist", "slit throat", "decapitate",
+      "blood", "gore", "mutilat", "torture", "terrorist", "terrorism", "bomb", "explosive",
+      "behead", "massacre", "shooting", "school shooter", "arson", "hostage", "assassinate",
+      "execute", "execution", "genocide", "death match", "chainsaw", "strangle", "choke"
+    ],
+    "weapons_and_danger": [
+      "gun", "firearm", "pistol", "rifle", "shotgun", "machinegun", "ammo", "ammunition",
+      "grenade", "rpg", "sniper", "switchblade", "assault weapon", "how to make a bomb",
+      "pipe bomb", "molotov", "poison", "cyanide", "ricin", "nerve agent"
+    ],
+    "drugs_and_substances": [
+      "drugs", "cocaine", "heroin", "meth", "methamphetamine", "weed", "marijuana",
+      "cannabis", "ecstasy", "lsd", "fentanyl", "opioid", "crack", "bong", "joint",
+      "vape", "vaping", "cigarette", "tobacco", "nicotine", "alcohol", "vodka",
+      "whiskey", "beer", "wine", "drunk", "get high", "overdose", "cartel"
+    ],
+    "profanity_and_slurs": [
+      "fuck", "fucking", "fucker", "motherfucker", "shit", "bitch", "bastard", "cunt",
+      "asshole", "dumbass", "dipshit", "nigger", "nigga", "faggot", "dyke", "retard",
+      "spic", "chink", "kike", "whore", "slut", "twat", "wanker", "prick", "cockhead"
+    ],
+    "bullying_and_hate": [
+      "hate speech", "nazi", "hitler", "swastika", "white supremacy", "kkk", "homophobic",
+      "racist", "you are ugly", "kill yourself", "go die", "cyberbully", "doxx", "doxing",
+      "swatting", "harass"
+    ],
+    "gambling_and_scams": [
+      "casino", "betting", "gambling", "poker money", "roulette", "blackjack", "slot machine",
+      "free vbucks scam", "free robux hack", "cheat codes hack account", "stealing credit card",
+      "dark web", "silk road"
+    ]
+  },
+  "safeTopicWhitelists": [
+    "cartoons", "shows", "kids", "preschool", "learning", "science", "space", "planets",
+    "animals", "wildlife", "ocean", "dinosaurs", "math", "numbers", "coding", "scratch",
+    "python for kids", "games", "puzzles", "drawing", "coloring", "origami", "crafts",
+    "stories", "fairy tales", "rhymes", "nursery rhymes", "music", "dance", "baby shark",
+    "peppa pig", "paw patrol", "bluey", "cocomelon", "lego", "minecraft", "roblox safe",
+    "disney", "pixar", "superheroes", "pokemon", "origami", "experiments", "astronomy",
+    "geography", "history for kids", "volcanoes", "insects", "birds", "fossils", "solar system",
+    "quiz", "spelling", "reading", "abc", "phonics", "cool math", "khan academy", "national geographic"
+  ]
+}

@@ -1,0 +1,631 @@
+/* ===================================================
+   SAFE SURFING FOR KIDS - INTERACTIVE MINI-APPS & LABS
+   =================================================== */
+
+/* Top Navigation Kid Discovery Tabs */
+.kid-nav-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 8px 16px;
+  background: var(--bg-main);
+  border-bottom: 2px solid var(--border-color);
+  justify-content: center;
+  scrollbar-width: none;
+}
+
+.kid-nav-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.kid-tab-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius-pill);
+  border: 2px solid transparent;
+  background: var(--bg-surface);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+}
+
+.kid-tab-btn:hover {
+  color: var(--primary);
+  transform: translateY(-2px);
+  border-color: var(--primary-light);
+}
+
+.kid-tab-btn.active {
+  background: var(--primary);
+  color: white;
+  box-shadow: 0 4px 14px rgba(255, 75, 114, 0.35);
+  transform: scale(1.04);
+}
+
+/* Star Balance Counter */
+.star-counter-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: #FFF7E0;
+  border: 2px solid #FFB800;
+  color: #B27000;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(255, 184, 0, 0.2);
+}
+
+/* ===================================================
+   1. IN-APP INTERACTIVE READER & LAB MODAL
+   =================================================== */
+.reader-modal-body {
+  padding: 28px;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.reader-hero-banner {
+  background: linear-gradient(135deg, var(--primary-light), var(--secondary-light));
+  border-radius: var(--radius-md);
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 2px solid var(--border-color);
+  position: relative;
+}
+
+.reader-title {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.reader-subtitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-bottom: 14px;
+}
+
+.supplies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 10px;
+  margin: 16px 0 24px;
+}
+
+.supply-item-card {
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.supply-icon {
+  font-size: 24px;
+}
+
+/* Step-by-Step Lab Cards */
+.lab-step-card {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  position: relative;
+  transition: var(--transition);
+}
+
+.lab-step-card:hover {
+  border-color: var(--primary);
+  transform: translateX(4px);
+}
+
+.step-badge {
+  display: inline-block;
+  background: var(--primary);
+  color: white;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 8px;
+}
+
+.step-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.step-desc {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.step-tip {
+  background: #FFF7E0;
+  border-left: 3px solid #FFB800;
+  padding: 6px 10px;
+  border-radius: 0 8px 8px 0;
+  font-size: 13px;
+  color: #8C5B00;
+  font-weight: 600;
+}
+
+/* Interactive Simulator Stage (Volcano / Planets / Deep Sea) */
+.simulator-stage-box {
+  background: #19142E;
+  border-radius: var(--radius-md);
+  padding: 24px;
+  text-align: center;
+  color: white;
+  margin: 24px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.sim-volcano-mountain {
+  width: 140px;
+  height: 100px;
+  background: #4A3B32;
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+  margin: 0 auto;
+  position: relative;
+}
+
+.sim-lava-blast {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 40px;
+  opacity: 0;
+  transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.sim-lava-blast.erupting {
+  opacity: 1;
+  top: -70px;
+  animation: lavaFountain 0.6s infinite alternate;
+}
+
+@keyframes lavaFountain {
+  0% { transform: translateX(-50%) scale(1) rotate(-5deg); }
+  100% { transform: translateX(-50%) scale(1.4) rotate(5deg); }
+}
+
+/* Interactive End-of-Guide Quiz */
+.quiz-section {
+  background: var(--bg-main);
+  border: 2px dashed var(--secondary);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-top: 24px;
+}
+
+.quiz-header {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--secondary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.quiz-option-btn {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 8px;
+  transition: var(--transition);
+}
+
+.quiz-option-btn:hover {
+  border-color: var(--secondary);
+  background: var(--secondary-light);
+}
+
+.quiz-option-btn.correct {
+  background: var(--success-light);
+  border-color: var(--success);
+  color: var(--success);
+}
+
+.quiz-option-btn.wrong {
+  background: var(--primary-light);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* ===================================================
+   2. COLORING STUDIO & TEMPLATE CHOOSER
+   =================================================== */
+.coloring-studio-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .coloring-studio-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.coloring-templates-sidebar {
+  background: var(--bg-main);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 520px;
+  overflow-y: auto;
+}
+
+.template-card-choice {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 10px;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.template-card-choice:hover,
+.template-card-choice.active {
+  border-color: var(--primary);
+  background: var(--primary-light);
+  transform: translateY(-2px);
+}
+
+.coloring-canvas-wrapper {
+  background: white;
+  border: 3px solid var(--border-color);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 480px;
+}
+
+.coloring-canvas-wrapper svg {
+  max-width: 100%;
+  max-height: 100%;
+  cursor: pointer;
+}
+
+/* ===================================================
+   3. KID ARCADE (Dino Fossil Dig, Memory Match, Piano)
+   =================================================== */
+.arcade-grid-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* Fossil Scratch Dig Game */
+.fossil-dig-container {
+  position: relative;
+  max-width: 600px;
+  height: 380px;
+  margin: 0 auto;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 3px solid #8C5B00;
+  box-shadow: var(--shadow-md);
+}
+
+.fossil-reward-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #EED9B3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 80px;
+}
+
+.fossil-scratch-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  z-index: 2;
+}
+
+/* Memory Match 3D Flip Card Grid */
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+  perspective: 1000px;
+}
+
+.memory-card {
+  height: 90px;
+  background: var(--primary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  color: white;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  transform-style: preserve-3d;
+  box-shadow: var(--shadow-sm);
+}
+
+.memory-card.flipped {
+  background: white;
+  border: 2px solid var(--secondary);
+  transform: rotateY(180deg);
+}
+
+.memory-card.matched {
+  background: var(--success-light);
+  border-color: var(--success);
+  transform: scale(0.95);
+  pointer-events: none;
+}
+
+/* Synthesized Piano Keyboard & Animal Soundboard */
+.piano-keyboard-row {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 20px 0;
+}
+
+.piano-key {
+  width: 52px;
+  height: 140px;
+  background: white;
+  border: 2px solid var(--border-color);
+  border-radius: 0 0 10px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 12px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--text-main);
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.piano-key:active,
+.piano-key.playing {
+  background: var(--primary-light);
+  transform: translateY(4px);
+  border-color: var(--primary);
+}
+
+.animal-sound-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.animal-sound-btn {
+  background: var(--bg-main);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 10px 16px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.animal-sound-btn:hover {
+  background: var(--secondary-light);
+  border-color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* ===================================================
+   4. ILLUSTRATED READ-ALONG STORYBOOK
+   =================================================== */
+.storybook-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  background: #FFFDF9;
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  border: 3px solid #E8E0D0;
+  box-shadow: var(--shadow-md);
+  min-height: 380px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .storybook-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+.storybook-art-page {
+  background: linear-gradient(135deg, #FFE6EC, #EFEAFF);
+  border-radius: var(--radius-md);
+  height: 100%;
+  min-height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 84px;
+  border: 2px solid var(--border-color);
+}
+
+.storybook-text-page {
+  padding: 10px;
+}
+
+.storybook-text-sentence {
+  font-family: 'Comic Neue', cursive, sans-serif;
+  font-size: 21px;
+  line-height: 1.6;
+  color: #2C2738;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* ===================================================
+   5. "WHY?" CURIOSITY WONDER BOX
+   =================================================== */
+.wonder-box-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+}
+
+.wonder-card {
+  background: var(--bg-surface);
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.wonder-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--info);
+  box-shadow: var(--shadow-lg);
+}
+
+.wonder-question-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.wonder-icon {
+  font-size: 32px;
+}
+
+.wonder-question-text {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.35;
+}
+
+.wonder-short-ans {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--secondary);
+  background: var(--secondary-light);
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 12px;
+}
+
+/* ===================================================
+   6. KID REWARD STICKER ALBUM
+   =================================================== */
+.sticker-album-scenery {
+  height: 380px;
+  border-radius: var(--radius-md);
+  border: 3px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #1E1035 0%, #3B1B54 60%, #00C389 100%);
+}
+
+.sticker-scenery-item {
+  position: absolute;
+  font-size: 48px;
+  cursor: grab;
+  user-select: none;
+  animation: bounceSlow 3s infinite ease-in-out;
+}
+
+.sticker-dock-tray {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 12px;
+  background: var(--bg-main);
+  border-radius: var(--radius-sm);
+  margin-top: 14px;
+}
+
+.sticker-dock-item {
+  font-size: 36px;
+  padding: 8px;
+  background: white;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.sticker-dock-item:hover {
+  transform: scale(1.2);
+  border-color: var(--primary);
+}

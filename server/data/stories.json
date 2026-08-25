@@ -1,0 +1,336 @@
+[
+  {
+    "id": "story-little-star",
+    "title": "✨ The Little Star That Wanted to Dance",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "⭐",
+    "badge": "🌙 Bedtime Story",
+    "themeColor": "#7952FC",
+    "readTime": "3 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🌌",
+        "title": "High in the Velvet Night",
+        "text": "Once upon a starry evening, high in the deep indigo sky, lived a tiny star named Twinkle. While all the older stars stayed in their neat constellations, Twinkle loved to spin and sparkle with excitement!",
+        "soundCue": "chime"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🌙",
+        "title": "A Wise Word from the Moon",
+        "text": "\"Why must we stand so still, Grandmother Moon?\" Twinkle whispered. The silvery Moon smiled gently and said, \"You were made to shine, little one. Find your own rhythm across the Milky Way!\"",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "☄️",
+        "title": "The Cosmic Dance",
+        "text": "Twinkle took a deep breath, wiggled its five glowing points, and leapt into a graceful spin! Comet Dusty zipped by with a sparkling tail of gold, and together they danced a dazzling waltz across the galaxy.",
+        "soundCue": "fanfare"
+      },
+      {
+        "pageNumber": 4,
+        "image": "😴",
+        "title": "Sweet Dreams, Little Star",
+        "text": "Down on Earth, children looked up through their bedroom windows and made happy wishes on the dancing star. Feeling warm and cozy, Twinkle curled up on a soft purple cloud, glowing softly as the whole world fell peacefully asleep.",
+        "soundCue": "chime"
+      }
+    ]
+  },
+  {
+    "id": "story-brave-dino",
+    "title": "🦕 Barnaby the Brave Little Dinosaur",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🦖",
+    "badge": "🌿 Dino Adventure",
+    "themeColor": "#00C389",
+    "readTime": "4 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🌴",
+        "title": "The Valley of Giant Ferns",
+        "text": "Barnaby was a baby Stegosaurus with emerald green scales and bright orange back plates. Even though he was small, he had the biggest heart in the whole prehistoric jungle!",
+        "soundCue": "boop"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🐣",
+        "title": "A Friend in Trouble",
+        "text": "One sunny morning, Barnaby heard a tiny squeak near the tall fern tree. A baby Pterodactyl named Pip had tumbled out of her nest and couldn't flap her little wings back up!",
+        "soundCue": "oops"
+      },
+      {
+        "pageNumber": 3,
+        "image": "🪜",
+        "title": "The Stego Ladder",
+        "text": "\"Don't worry, Pip!\" called Barnaby. He carefully backed up against the tree trunk. His sturdy back plates formed perfect little stepping stones. With two hops and a flap, Pip hopped right up to her cozy nest!",
+        "soundCue": "fanfare"
+      },
+      {
+        "pageNumber": 4,
+        "image": "🌈",
+        "title": "Heroes of the Jungle",
+        "text": "Pip's mother chirped with joyful gratitude and gifted Barnaby a juicy bunch of rainbow berries. Barnaby marched home proudly, proving that being kind and helping friends is the truest superpower of all.",
+        "soundCue": "chime"
+      }
+    ]
+  },
+  {
+    "id": "story-oliver-owl",
+    "title": "🦉 Oliver the Owl Who Loved the Daytime",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🦉",
+    "badge": "☀️ Sunshine Tale",
+    "themeColor": "#F59E0B",
+    "readTime": "3 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🌳",
+        "title": "The Sleepy Oak Tree",
+        "text": "All owls sleep during the bright daytime, but not little Oliver! Oliver loved watching honeybees buzz, sunflowers turn toward the sun, and red squirrels play tag.",
+        "soundCue": "chime"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🕶️",
+        "title": "The Leaf Sunglasses",
+        "text": "Because the sun was bright for his big round eyes, Oliver crafted a cool pair of sunglasses using two translucent green sycamore leaves. Now he could explore the sunny meadows without squinting!",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "🦋",
+        "title": "The Butterfly Parade",
+        "text": "Oliver led a cheerful parade of blue swallowtail butterflies across the clover fields. He showed the daytime animals that even if you are different, you can always share in the daylight joy!",
+        "soundCue": "fanfare"
+      }
+    ]
+  },
+  {
+    "id": "story-clara-cloud",
+    "title": "☁️ Captain Clara and the Cloud Island",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🎈",
+    "badge": "✈️ Sky Adventure",
+    "themeColor": "#00B4D8",
+    "readTime": "4 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🎈",
+        "title": "The Rainbow Airship",
+        "text": "Captain Clara was an adventurous seven-year-old pilot who flew a hot-air balloon named The Buttercup. Her compass always pointed toward mysterious floating sky islands!",
+        "soundCue": "chime"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🏰",
+        "title": "The Cotton Candy Castle",
+        "text": "High above the stormy rainclouds, Clara discovered an island made entirely of fluffy pink and blue clouds where friendly sky rabbits baked cotton candy pies!",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "🌈",
+        "title": "The Rainbow Slide Home",
+        "text": "After a day of cloud-jumping games, the sky rabbits built Clara a giant rainbow slide. She slid all the way down, landing right in her backyard just in time for warm dinner!",
+        "soundCue": "fanfare"
+      }
+    ]
+  },
+  {
+    "id": "story-beep-boop",
+    "title": "🤖 Beep-Boop: The Robot Who Learned to Laugh",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🤖",
+    "badge": "💡 STEM Heart",
+    "themeColor": "#3B82F6",
+    "readTime": "3 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "⚙️",
+        "title": "The Quiet Workshop",
+        "text": "Beep-Boop was a shiny silver robot who knew all the math equations in the universe. But there was one mystery code in his circuits he couldn't solve: how to tell a funny joke!",
+        "soundCue": "boop"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🍌",
+        "title": "The Banana Peel Discovery",
+        "text": "One afternoon, a squirrel slipped on a banana peel, did a silly backflip, and landed right on Beep-Boop's shiny head! A warm buzzing tickled his processor.",
+        "soundCue": "oops"
+      },
+      {
+        "pageNumber": 3,
+        "image": "😂",
+        "title": "BZZT-HAHAHA!",
+        "text": "\"Giggle-giggle-BEEP!\" laughed the robot. His antenna flashed in rainbow colors! From that day on, Beep-Boop became the happiest joke-telling robot in town.",
+        "soundCue": "fanfare"
+      }
+    ]
+  },
+  {
+    "id": "story-coral-turtle",
+    "title": "🐠 Coral & the Whispering Sea Turtle",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🐢",
+    "badge": "🌊 Ocean Magic",
+    "themeColor": "#0284C7",
+    "readTime": "3 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🪸",
+        "title": "The Great Barrier Reef",
+        "text": "Coral was a little clownfish with bright orange stripes who lived in a cozy purple sea anemone. She loved listening to the gentle ocean currents playing musical notes on sea shells.",
+        "soundCue": "chime"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🐢",
+        "title": "Elder Shelly's Wisdom",
+        "text": "Elder Shelly, a hundred-year-old sea turtle, swam by with a gleaming pearl on his shell. \"Follow the singing whale songs, little Coral, and you will find the sunken treasure of glowing kelp!\"",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "✨",
+        "title": "The Glowing Kelp Garden",
+        "text": "Coral swam deeper and discovered a magical forest of turquoise kelp that illuminated the whole ocean floor like thousands of underwater nightlights!",
+        "soundCue": "fanfare"
+      }
+    ]
+  },
+  {
+    "id": "story-drake-dragon",
+    "title": "🐉 Drake the Dragon Who Loved Marshmallows",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🐲",
+    "badge": "🔥 Warm Comedy",
+    "themeColor": "#EF4444",
+    "readTime": "4 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "⛰️",
+        "title": "The Mountain Cave",
+        "text": "Drake was a friendly purple dragon who breathed warm, golden caramel flames. Unlike other dragons who hoarded gold coins, Drake's greatest treasure was a giant jar of fluffy marshmallows!",
+        "soundCue": "boop"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🏕️",
+        "title": "Campfire Hero",
+        "text": "When a group of lost campers couldn't light their campfire in the rainy forest, Drake gently puffed a soft warm flame to toast their golden s'mores perfectly!",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "🥳",
+        "title": "The Dragon Campout",
+        "text": "The happy campers crowned Drake the official Campfire Mascot, and they spent the whole starry night singing songs and sharing gooey roasted marshmallows together.",
+        "soundCue": "fanfare"
+      }
+    ]
+  },
+  {
+    "id": "story-maya-moon",
+    "title": "🚀 Maya and the Lunar Rover",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "👩‍🚀",
+    "badge": "🪐 Space Mission",
+    "themeColor": "#8B5CF6",
+    "readTime": "4 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🌕",
+        "title": "Basecamp Artemis",
+        "text": "Maya was the youngest space scientist on Moon Base Artemis. Her favorite machine was 'Sparky', a six-wheeled solar-powered rover with a robotic scoop.",
+        "soundCue": "chime"
+      },
+      {
+        "pageNumber": 2,
+        "image": "💎",
+        "title": "The Moon Crystal",
+        "text": "While driving across the Sea of Tranquility, Sparky's metal detectors beeped like crazy. Maya dug into the silver dust and unearthed a glowing ice crystal from the Moon's South Pole!",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "🌍",
+        "title": "Looking at Earth",
+        "text": "Maya radioed the Earth station with the great discovery. Looking out the dome window at the blue marble planet Earth, she smiled knowing human curiosity reaches to the stars.",
+        "soundCue": "fanfare"
+      }
+    ]
+  },
+  {
+    "id": "story-magic-paint",
+    "title": "🎨 The Magic Paintbrush of Whispering Woods",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🖌️",
+    "badge": "✨ Art Fantasy",
+    "themeColor": "#EC4899",
+    "readTime": "3 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🌲",
+        "title": "The Gray Forest",
+        "text": "In the Whispering Woods, winter had taken away all the colors, leaving the trees gray and quiet. A little painter named Leo discovered a glowing gold paintbrush near an enchanted hollow oak.",
+        "soundCue": "chime"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🌸",
+        "title": "Bringing Spring to Life",
+        "text": "With one gentle stroke in the air, Leo painted a streak of crimson red—and real wild roses bloomed! A swirl of emerald green turned the moss fuzzy and warm.",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "🦋",
+        "title": "A Masterpiece Forest",
+        "text": "Soon, the woods echoed with chirping songbirds and dancing deer. Leo learned that creativity and color have the magical power to bring joy everywhere!",
+        "soundCue": "fanfare"
+      }
+    ]
+  },
+  {
+    "id": "story-missing-cupcake",
+    "title": "🧁 The Mystery of the Missing Cupcake",
+    "author": "SafeSurfer Storybook",
+    "coverIcon": "🧁",
+    "badge": "🔎 Detective Fun",
+    "themeColor": "#10B981",
+    "readTime": "3 min read",
+    "pages": [
+      {
+        "pageNumber": 1,
+        "image": "🎂",
+        "title": "Detective Sam on the Case",
+        "text": "Detective Sam adjusted his mini magnifying glass. The strawberry sprinkle cupcake on the kitchen counter had vanished into thin air! But what was left behind? Tiny pink frosting pawprints!",
+        "soundCue": "boop"
+      },
+      {
+        "pageNumber": 2,
+        "image": "🐾",
+        "title": "Following the Clues",
+        "text": "The pawprints led past the living room couch, under the dining table, and straight into the sunny laundry basket near the window.",
+        "soundCue": "pop"
+      },
+      {
+        "pageNumber": 3,
+        "image": "🐶",
+        "title": "The Sweet Culprit",
+        "text": "There was Buster the puppy, sound asleep with strawberry icing on his cute black nose! Sam chuckled, brushed off the puppy's snout, and promised to bake pup-friendly biscuits next time.",
+        "soundCue": "fanfare"
+      }
+    ]
+  }
+]

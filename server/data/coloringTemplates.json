@@ -1,0 +1,323 @@
+[
+  {
+    "id": "tpl-trex",
+    "name": "Roaring T-Rex Dinosaur",
+    "icon": "🦖",
+    "category": "Prehistoric",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 150 120 Q 200 80 280 90 Q 320 95 340 130 Q 360 180 320 200 Q 290 210 250 200 Q 280 250 300 320 L 320 380 L 290 380 L 270 340 L 230 340 L 220 380 L 190 380 L 210 310 Q 180 280 140 290 L 80 340 L 60 320 L 110 260 Q 110 180 150 120 Z" },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 290, "cy": 125, "r": 12 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 294, "cy": 123, "r": 4 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 270 170 L 280 185 L 290 170 L 300 185 L 310 170" }
+    ]
+  },
+  {
+    "id": "tpl-stego",
+    "name": "Spiky Stegosaurus",
+    "icon": "🦕",
+    "category": "Prehistoric",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 80 260 Q 120 180 220 170 Q 280 170 320 230 Q 340 250 350 290 L 320 350 L 290 350 L 280 280 L 170 280 L 160 350 L 130 350 L 120 280 Q 90 280 80 260 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 130 180 L 150 130 L 170 180 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 180 160 L 205 110 L 230 160 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 240 160 L 265 120 L 290 170 Z" },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 95, "cy": 245, "r": 4 }
+    ]
+  },
+  {
+    "id": "tpl-triceratops",
+    "name": "Three-Horned Triceratops",
+    "icon": "🦏",
+    "category": "Prehistoric",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 140, "cy": 180, "r": 60 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 140 210 Q 200 180 280 190 Q 340 210 350 280 L 320 340 L 290 340 L 280 280 L 200 280 L 190 340 L 160 340 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 120 150 L 80 110 L 130 130 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 160 150 L 190 100 L 170 140 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 90 200 L 60 195 L 90 215 Z" }
+    ]
+  },
+  {
+    "id": "tpl-rocket",
+    "name": "Cosmic Space Rocket",
+    "icon": "🚀",
+    "category": "Space",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 200 80 Q 250 140 250 260 L 150 260 Q 150 140 200 80 Z" },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 170, "r": 28 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 150 220 L 100 290 L 150 270 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 250 220 L 300 290 L 250 270 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 170 260 L 160 320 L 185 290 L 200 340 L 215 290 L 240 320 L 230 260 Z" }
+    ]
+  },
+  {
+    "id": "tpl-alien",
+    "name": "Friendly Martian Alien",
+    "icon": "👽",
+    "category": "Space",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 160, "r": 65 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 2, "cx": 175, "cy": 150, "r": 14 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 2, "cx": 225, "cy": 150, "r": 14 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 2, "cx": 200, "cy": 120, "r": 10 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 180 190 Q 200 210 220 190" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 170 225 L 150 320 L 250 320 L 230 225 Z" }
+    ]
+  },
+  {
+    "id": "tpl-astronaut",
+    "name": "Space Astronaut",
+    "icon": "👨‍🚀",
+    "category": "Space",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 140, "r": 50 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "x": 170, "y": 120, "width": 60, "height": 40, "rx": 10 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "x": 150, "y": 190, "width": 100, "height": 110, "rx": 15 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "x": 160, "y": 300, "width": 30, "height": 60, "rx": 8 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "x": 210, "y": 300, "width": 30, "height": 60, "rx": 8 }
+    ]
+  },
+  {
+    "id": "tpl-saturn",
+    "name": "Planet Saturn & Rings",
+    "icon": "🪐",
+    "category": "Space",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 200, "r": 65 },
+      { "type": "path", "fill": "none", "stroke": "#222222", "strokeWidth": 5, "d": "M 80 200 Q 200 130 320 200 Q 200 270 80 200 Z" }
+    ]
+  },
+  {
+    "id": "tpl-unicorn",
+    "name": "Magical Rainbow Unicorn",
+    "icon": "🦄",
+    "category": "Fantasy",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 180, "cy": 180, "r": 50 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 180 130 L 220 60 L 195 130 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 140 140 L 120 110 L 150 130 Z" },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 195, "cy": 175, "r": 5 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 160 230 Q 200 220 260 240 Q 300 280 290 340 L 260 340 L 250 280 L 190 280 L 180 340 L 150 340 Z" }
+    ]
+  },
+  {
+    "id": "tpl-castle",
+    "name": "Fairytale Princess Castle",
+    "icon": "🏰",
+    "category": "Fantasy",
+    "elements": [
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "x": 130, "y": 180, "width": 140, "height": 140 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "x": 90, "y": 140, "width": 50, "height": 180 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "x": 260, "y": 140, "width": 50, "height": 180 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 90 140 L 115 80 L 140 140 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 260 140 L 285 80 L 310 140 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 175 320 Q 175 250 200 250 Q 225 250 225 320 Z" }
+    ]
+  },
+  {
+    "id": "tpl-wizard",
+    "name": "Wizard Hat & Magic Wand",
+    "icon": "🧙‍♂️",
+    "category": "Fantasy",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 100 280 Q 200 240 300 280 L 270 300 Q 200 280 130 300 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 140 260 Q 220 180 200 80 Q 240 180 260 260 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 70 120 L 120 220 L 110 230 L 60 130 Z" }
+    ]
+  },
+  {
+    "id": "tpl-superhero",
+    "name": "Superhero Emblem Shield",
+    "icon": "🦸",
+    "category": "Fantasy",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 5, "d": "M 120 100 L 280 100 L 280 200 Q 280 280 200 320 Q 120 280 120 200 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 200 130 L 215 170 L 255 170 L 225 195 L 235 235 L 200 210 L 165 235 L 175 195 L 145 170 L 185 170 Z" }
+    ]
+  },
+  {
+    "id": "tpl-kitten",
+    "name": "Cute Fluffy Kitten",
+    "icon": "🐱",
+    "category": "Animals",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 160, "r": 50 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 160 125 L 150 80 L 185 115 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 240 125 L 250 80 L 215 115 Z" },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 180, "cy": 155, "r": 5 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 220, "cy": 155, "r": 5 },
+      { "type": "circle", "fill": "#FF8A00", "stroke": "#222222", "strokeWidth": 2, "cx": 200, "cy": 170, "r": 4 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 170 210 Q 150 280 160 320 L 240 320 Q 250 280 230 210 Z" }
+    ]
+  },
+  {
+    "id": "tpl-puppy",
+    "name": "Playful Puppy Dog",
+    "icon": "🐶",
+    "category": "Animals",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 160, "r": 55 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 150 140 Q 120 160 130 210 Q 150 210 160 170 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 250 140 Q 280 160 270 210 Q 250 210 240 170 Z" },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 180, "cy": 155, "r": 6 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 220, "cy": 155, "r": 6 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 200, "cy": 175, "r": 8 }
+    ]
+  },
+  {
+    "id": "tpl-lion",
+    "name": "Safari King Lion",
+    "icon": "🦁",
+    "category": "Animals",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 5, "cx": 200, "cy": 190, "r": 80 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 190, "r": 48 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 180, "cy": 180, "r": 5 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 220, "cy": 180, "r": 5 },
+      { "type": "path", "fill": "#000000", "stroke": "#000000", "strokeWidth": 2, "d": "M 192 195 L 208 195 L 200 205 Z" }
+    ]
+  },
+  {
+    "id": "tpl-panda",
+    "name": "Cute Bamboo Panda",
+    "icon": "🐼",
+    "category": "Animals",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 180, "r": 60 },
+      { "type": "circle", "fill": "#222222", "stroke": "#222222", "strokeWidth": 2, "cx": 150, "cy": 130, "r": 20 },
+      { "type": "circle", "fill": "#222222", "stroke": "#222222", "strokeWidth": 2, "cx": 250, "cy": 130, "r": 20 },
+      { "type": "circle", "fill": "#222222", "stroke": "#222222", "strokeWidth": 2, "cx": 175, "cy": 175, "r": 14 },
+      { "type": "circle", "fill": "#222222", "stroke": "#222222", "strokeWidth": 2, "cx": 225, "cy": 175, "r": 14 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#FFFFFF", "strokeWidth": 1, "cx": 175, "cy": 175, "r": 4 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#FFFFFF", "strokeWidth": 1, "cx": 225, "cy": 175, "r": 4 }
+    ]
+  },
+  {
+    "id": "tpl-butterfly",
+    "name": "Flying Flower Butterfly",
+    "icon": "🦋",
+    "category": "Animals",
+    "elements": [
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "x": 192, "y": 140, "width": 16, "height": 120, "rx": 8 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 200, "cy": 130, "r": 12 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 192 160 Q 110 110 100 170 Q 110 220 192 200 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 208 160 Q 290 110 300 170 Q 290 220 208 200 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 192 210 Q 130 230 140 270 Q 180 280 192 240 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 208 210 Q 270 230 260 270 Q 220 280 208 240 Z" }
+    ]
+  },
+  {
+    "id": "tpl-dolphin",
+    "name": "Ocean Jumping Dolphin",
+    "icon": "🐬",
+    "category": "Animals",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 90 230 Q 140 120 240 130 Q 310 160 340 220 L 320 220 Q 270 180 200 190 L 150 250 L 130 230 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 200 140 L 220 90 L 235 140 Z" },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 120, "cy": 205, "r": 4 }
+    ]
+  },
+  {
+    "id": "tpl-turtle",
+    "name": "Giant Sea Turtle",
+    "icon": "🐢",
+    "category": "Animals",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 200, "r": 70 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 200, "cy": 200, "r": 35 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 200 90 Q 200 60 230 70 Q 240 100 200 130 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 150 160 Q 90 120 70 150 Q 80 190 140 190 Z" },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 250 160 Q 310 120 330 150 Q 320 190 260 190 Z" }
+    ]
+  },
+  {
+    "id": "tpl-frog",
+    "name": "Happy Pond Frog",
+    "icon": "🐸",
+    "category": "Animals",
+    "elements": [
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 210, "r": 60 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 165, "cy": 155, "r": 20 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 235, "cy": 155, "r": 20 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 165, "cy": 155, "r": 7 },
+      { "type": "circle", "fill": "#000000", "stroke": "#000000", "strokeWidth": 1, "cx": 235, "cy": 155, "r": 7 },
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "d": "M 170 215 Q 200 240 230 215" }
+    ]
+  },
+  {
+    "id": "tpl-robot",
+    "name": "Friendly Robot Friend",
+    "icon": "🤖",
+    "category": "Vehicles & Tech",
+    "elements": [
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "x": 150, "y": 100, "width": 100, "height": 80, "rx": 12 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 175, "cy": 135, "r": 12 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 225, "cy": 135, "r": 12 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "x": 140, "y": 200, "width": 120, "height": 110, "rx": 10 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 2, "x": 165, "y": 225, "width": 70, "height": 45, "rx": 6 }
+    ]
+  },
+  {
+    "id": "tpl-monster-truck",
+    "name": "Giant Monster Truck",
+    "icon": "🚜",
+    "category": "Vehicles & Tech",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 110 200 L 150 140 L 260 140 L 300 200 L 310 240 L 90 240 Z" },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 6, "cx": 140, "cy": 270, "r": 45 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 6, "cx": 260, "cy": 270, "r": 45 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 140, "cy": 270, "r": 20 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 260, "cy": 270, "r": 20 }
+    ]
+  },
+  {
+    "id": "tpl-racecar",
+    "name": "Super Fast Race Car",
+    "icon": "🏎️",
+    "category": "Vehicles & Tech",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 80 240 Q 150 200 220 200 Q 300 200 340 240 L 330 270 L 70 270 Z" },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 5, "cx": 120, "cy": 275, "r": 25 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 5, "cx": 290, "cy": 275, "r": 25 }
+    ]
+  },
+  {
+    "id": "tpl-submarine",
+    "name": "Deep Sea Yellow Submarine",
+    "icon": "🚢",
+    "category": "Vehicles & Tech",
+    "elements": [
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "x": 100, "y": 170, "width": 200, "height": 100, "rx": 50 },
+      { "type": "rect", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "x": 180, "y": 120, "width": 40, "height": 50 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 150, "cy": 215, "r": 18 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 200, "cy": 215, "r": 18 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 3, "cx": 250, "cy": 215, "r": 18 }
+    ]
+  },
+  {
+    "id": "tpl-icecream",
+    "name": "Triple-Scoop Ice Cream Sundae",
+    "icon": "🍦",
+    "category": "Yummy Treats",
+    "elements": [
+      { "type": "path", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "d": "M 150 210 L 200 340 L 250 210 Z" },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 200, "cy": 180, "r": 35 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 170, "cy": 140, "r": 30 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 230, "cy": 140, "r": 30 },
+      { "type": "circle", "fill": "#FF0000", "stroke": "#222222", "strokeWidth": 2, "cx": 200, "cy": 95, "r": 12 }
+    ]
+  },
+  {
+    "id": "tpl-rainbow-cloud",
+    "name": "Cheerful Rainbow Cloud",
+    "icon": "🌈",
+    "category": "Nature",
+    "elements": [
+      { "type": "path", "fill": "none", "stroke": "#222222", "strokeWidth": 8, "d": "M 80 270 Q 200 70 320 270" },
+      { "type": "path", "fill": "none", "stroke": "#222222", "strokeWidth": 8, "d": "M 100 270 Q 200 100 300 270" },
+      { "type": "path", "fill": "none", "stroke": "#222222", "strokeWidth": 8, "d": "M 120 270 Q 200 130 280 270" },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 110, "cy": 270, "r": 35 },
+      { "type": "circle", "fill": "#FFFFFF", "stroke": "#222222", "strokeWidth": 4, "cx": 290, "cy": 270, "r": 35 }
+    ]
+  }
+]

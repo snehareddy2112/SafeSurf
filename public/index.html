@@ -3,150 +3,470 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Safe Search for Kids</title>
-  <style>
-    body {
-      font-family: 'Comic Sans MS', cursive;
-      text-align: center;
-      background-color: #f0f8ff;
-      padding: 20px;
-    }
-    h1 {
-      margin-bottom: 20px;
-    }
-    #search-container {
-      margin: 0 auto 20px;
-      max-width: 500px;
-    }
-    #search-input {
-      padding: 12px;
-      width: 70%;
-      border: 2px solid #4CAF50;
-      border-radius: 20px;
-      font-size: 16px;
-    }
-    #search-btn {
-      padding: 12px 24px;
-      background-color: #4CAF50;
-      color: white;
-      border: none;
-      border-radius: 20px;
-      cursor: pointer;
-      font-size: 16px;
-      margin-top: 10px;
-    }
-    #no-results {
-      margin-top: 30px;
-    }
-    .construction-container {
-      margin-top: 50px;
-      padding: 20px;
-    }
-    .construction-title {
-      font-size: 24px;
-      font-weight: bold;
-      margin-bottom: 10px;
-    }
-    .divider {
-      height: 1px;
-      background-color: #000;
-      margin: 15px auto;
-      width: 80%;
-    }
-    .refresh-message {
-      font-style: italic;
-      margin-top: 15px;
-    }
-  </style>
-</head>
-<body>
-  <h1>🔍 Safe Search for Kids</h1>
-    <div id="search-container">
-    <input type="text" id="search-input" placeholder="Search science, games, cartoons...">
-    <button id="search-btn">Search</button>
-  </div>
+  <title>Safe Surfing for Kids | Kid Safe Search & Interactive Playground</title>
+  <meta name="description" content="A vibrant YouTube Kids-inspired Safe Search Engine and Interactive Discovery Portal for children with 25 coloring drawings, 10 illustrated storybooks, curiosity wheel, arcade games, and zero external redirects.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
   
-  <div id="results"></div>
-  <div id="no-results" style="display:none;"></div>
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/themes.css">
+  <link rel="stylesheet" href="/css/animations.css">
+  <link rel="stylesheet" href="/css/interactive.css">
+</head>
+<body data-theme="candy-forest">
 
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const searchBtn = document.getElementById('search-btn');
-      const searchInput = document.getElementById('search-input');
-      const resultsDiv = document.getElementById('results');
-      const noResultsDiv = document.getElementById('no-results');
+  <!-- Whimsical Floating Background Elements -->
+  <div class="bg-decorations" aria-hidden="true">
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="star-decor star-1">⭐</div>
+    <div class="star-decor star-2">✨</div>
+    <div class="star-decor star-3">🌟</div>
+  </div>
 
-      const performSearch = async () => {
-        const query = searchInput.value.trim();
-        resultsDiv.innerHTML = '';
-        noResultsDiv.style.display = 'none';
-
-        if (!query) return;
-
-        try {
-          const response = await fetch('http://localhost:4000/api/check-safety', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ query })
-          });
-
-          const { safe, result, reason } = await response.json();
-
-          if (!safe && reason === 'under_construction') {
-            showUnderConstruction();
-          } else if (!safe) {
-            showBlockedMessage(reason);
-          } else if (result) {
-            showResult(result);
-          } else {
-            showUnderConstruction();
-          }
-
-        } catch (error) {
-          showUnderConstruction();
-        }
-      };
-
-      function showUnderConstruction() {
-        resultsDiv.innerHTML = `
-          <div class="construction-container">
-            <div class="construction-title">PAGE</div>
-            <div class="construction-title">UNDER CONSTRUCTION</div>
-            <div class="divider"></div>
-            <div>Under Construction</div>
-            <div class="refresh-message">Page will refresh in 3 seconds...</div>
-          </div>
-        `;
-        
-        setTimeout(() => {
-          window.location.reload();
-        }, 3000);
-      }
-
-      function showBlockedMessage(reason) {
-        noResultsDiv.innerHTML = `
-          <div class="construction-container">
-            <div class="construction-title">CONTENT BLOCKED</div>
-            <div>This search contains ${reason} content</div>
-          </div>
-        `;
-        noResultsDiv.style.display = 'block';
-      }
-function showResult(item) {
-  resultsDiv.innerHTML = `
-    <div class="result-item">
-      <img src="${item.image}" alt="${item.title}" style="max-width: 500px; margin-bottom: 50px;">
-      <h3>${item.title}</h3>
-      <a href="${item.url}" target="_blank">Visit Site</a>
+  <!-- Top Sticky Navigation Bar -->
+  <header class="top-navbar">
+    <div class="brand-container" id="brand-home-btn" title="SafeSurfer Kids Home">
+      <div class="brand-mascot">🛡️</div>
+      <h1 class="brand-title">
+        SafeSurfer <span>Kids</span>
+        <span class="brand-badge">SAFE ZONE</span>
+      </h1>
     </div>
-  `;
-}
-      // Event listeners
-      searchBtn.addEventListener('click', performSearch);
-      searchInput.addEventListener('keypress', (e) => {
-        if (e.key === 'Enter') performSearch();
-      });
-    });
-  </script>
+
+    <!-- Age Stage Switcher -->
+    <div class="age-switcher" role="group" aria-label="Select Age Profile">
+      <button type="button" class="age-btn" data-age="preschool" title="Ages 4 and under">
+        <span>🐣</span> Preschool
+      </button>
+      <button type="button" class="age-btn active" data-age="younger" title="Ages 5 to 8">
+        <span>🦁</span> Younger (5-8)
+      </button>
+      <button type="button" class="age-btn" data-age="older" title="Ages 9 to 12">
+        <span>🚀</span> Older (9-12)
+      </button>
+    </div>
+
+    <!-- Nav Actions -->
+    <div class="nav-actions">
+      <!-- Stars Counter -->
+      <div class="star-counter-badge" title="My Earned Stars!" onclick="window.stickerBook.openStickerModal()" style="cursor:pointer;">
+        <span>⭐</span> <span class="star-count-display">15</span>
+      </div>
+
+      <button type="button" class="icon-btn" id="theme-toggle-btn" title="Change Theme (Candy / Galaxy / Meadow / Ocean)">
+        🍭
+      </button>
+      <button type="button" class="icon-btn" id="sound-toggle-btn" title="Toggle Sound FX">
+        🔊
+      </button>
+      <button type="button" class="icon-btn parent-gate-btn" id="parent-gate-open-btn" title="Parental Controls & Settings">
+        🔒 Grown-ups
+      </button>
+    </div>
+  </header>
+
+  <!-- Kid Discovery Tabs -->
+  <nav class="kid-nav-tabs" aria-label="Interactive Kid Hubs">
+    <button type="button" class="kid-tab-btn active" onclick="location.reload()">
+      <span>🌟</span> Home Explore
+    </button>
+    <button type="button" class="kid-tab-btn" onclick="window.curiosityWheel.open()">
+      <span>🎡</span> Wheel of Wonder
+    </button>
+    <button type="button" class="kid-tab-btn" onclick="window.coloringStudio.open()">
+      <span>🎨</span> Coloring Studio (25)
+    </button>
+    <button type="button" class="kid-tab-btn" onclick="window.kidGames.open()">
+      <span>🕹️</span> Kid Arcade
+    </button>
+    <button type="button" class="kid-tab-btn" onclick="window.wonderBox.open()">
+      <span>❓</span> Wonder Box (15)
+    </button>
+    <button type="button" class="kid-tab-btn" onclick="window.storyReader.open()">
+      <span>📚</span> Bedtime Stories (10)
+    </button>
+    <button type="button" class="kid-tab-btn" onclick="window.stickerBook.openStickerModal()">
+      <span>🏆</span> My Sticker Album
+    </button>
+  </nav>
+
+  <!-- Main Content Body -->
+  <main class="main-content">
+    
+    <!-- Hero Search Section -->
+    <section class="hero-section">
+      <h2 class="hero-tagline">
+        Search & Discover <span>Safe Fun!</span>
+      </h2>
+      <p class="hero-subtitle">
+        Explore cartoons, science labs, animal facts, games, and interactive stories with zero redirects!
+      </p>
+
+      <!-- Main Search Form -->
+      <form id="search-form" class="search-wrapper" autocomplete="off">
+        <span class="search-icon-left" aria-hidden="true">🔍</span>
+        <input 
+          type="text" 
+          id="search-input" 
+          class="search-input" 
+          placeholder="Search dinosaurs, space, cartoons, math..." 
+          aria-label="Safe search query"
+        />
+        <div class="search-actions">
+          <button type="button" id="search-clear-btn" class="clear-btn" title="Clear search" aria-label="Clear search">
+            &times;
+          </button>
+          <button type="button" id="voice-search-btn" class="voice-btn" title="Voice Search (Speak to Search)" aria-label="Voice search">
+            🎙️
+          </button>
+          <button type="submit" class="submit-search-btn" aria-label="Execute search">
+            <span>Explore</span> 🚀
+          </button>
+        </div>
+      </form>
+
+      <!-- Quick Exploration Pills -->
+      <div class="quick-pills-row">
+        <button type="button" class="quick-pill" onclick="window.app.performSearch('Dinosaurs')">🦕 Dinosaurs</button>
+        <button type="button" class="quick-pill" onclick="window.app.performSearch('Solar System Space')">🚀 Space</button>
+        <button type="button" class="quick-pill" onclick="window.app.performSearch('Bluey')">📺 Bluey</button>
+        <button type="button" class="quick-pill" onclick="window.app.performSearch('Volcano Experiment')">🌋 Volcanoes</button>
+        <button type="button" class="quick-pill" onclick="window.app.performSearch('Numberblocks')">🔢 Numberblocks</button>
+        <button type="button" class="quick-pill magic-curious-btn" onclick="window.curiosityWheel.open()">🎡 Wheel of Wonder</button>
+      </div>
+    </section>
+
+    <!-- Category Pill Carousel -->
+    <nav class="categories-container" aria-label="Category Selection">
+      <div class="categories-scroll" id="categories-container">
+        <!-- Dynamically Populated by app.js -->
+      </div>
+    </nav>
+
+    <!-- Blocked Content Positive Redirection Screen (Hidden by default) -->
+    <section id="blocked-container" style="display:none;" aria-live="polite"></section>
+
+    <!-- Results & Explore Feed Grid -->
+    <section id="results-container" aria-live="polite">
+      <!-- Dynamically Populated by app.js -->
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       MODAL 1: SAFE VIDEO & MEDIA PLAYER MODAL
+       ============================================================ -->
+  <div class="modal-overlay" id="video-modal" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      <div class="video-player-container" id="video-player-embed">
+        <!-- iframe dynamically injected -->
+      </div>
+      <div class="video-modal-info">
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+          <h3 class="video-modal-title" id="video-modal-title">Safe Video</h3>
+          <button type="button" class="icon-btn" title="Read Aloud" onclick="window.speechManager.speakText(document.getElementById('video-modal-title').textContent + '. ' + document.getElementById('video-modal-desc').textContent)">
+            🔊
+          </button>
+        </div>
+        <p class="video-modal-desc" id="video-modal-desc"></p>
+        <div style="display:flex; gap:10px; align-items:center;">
+          <span style="background:var(--success-light); color:var(--success); font-weight:700; font-size:12px; padding:4px 12px; border-radius:var(--radius-pill);">
+            🛡️ Zero Ads & Restricted Child-Safe Mode
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 2: IN-APP INTERACTIVE DISCOVERY LAB & GUIDE READER
+       ============================================================ -->
+  <div class="modal-overlay" id="reader-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:850px;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      <div id="reader-modal-body" class="reader-modal-body">
+        <!-- Injected by interactiveReader.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 3: COLORING BOOK & ART STUDIO (25 TEMPLATES)
+       ============================================================ -->
+  <div class="modal-overlay" id="coloring-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:940px; padding:20px;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+        <h3 style="font-family:var(--font-display); font-size:24px; color:var(--primary); display:flex; align-items:center; gap:8px;">
+          🎨 Kid Coloring Book & Art Studio <span style="font-size:14px; background:var(--primary-light); color:var(--primary); padding:2px 10px; border-radius:var(--radius-pill);">25 Drawings</span>
+        </h3>
+        <div id="coloring-save-toast" style="display:none; background:var(--success-light); color:var(--success); font-weight:700; font-size:13px; padding:4px 12px; border-radius:var(--radius-pill);">
+          ⭐ Artwork Saved! +10 Stars Awarded!
+        </div>
+      </div>
+
+      <!-- Categories Pills -->
+      <div id="coloring-category-pills" style="display:flex; gap:6px; overflow-x:auto; margin-bottom:12px; padding-bottom:4px;"></div>
+
+      <!-- Color Swatches & Actions -->
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:14px; background:var(--bg-main); padding:10px 14px; border-radius:var(--radius-sm);">
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span style="font-family:var(--font-display); font-weight:700; font-size:13px; color:var(--text-muted);">Pick Color:</span>
+          <div id="coloring-swatches" style="display:flex; gap:6px; flex-wrap:wrap;"></div>
+        </div>
+
+        <div style="display:flex; gap:6px;">
+          <button type="button" class="quick-pill" onclick="window.coloringStudio.resetCurrentTemplate()">🗑️ Erase All</button>
+          <button type="button" class="quick-pill" style="background:var(--success); color:white; border:none;" onclick="window.coloringStudio.saveArtwork()">💾 Save to Gallery</button>
+        </div>
+      </div>
+
+      <!-- Studio Layout -->
+      <div class="coloring-studio-layout">
+        <!-- Sidebar Templates -->
+        <div class="coloring-templates-sidebar" id="coloring-template-choices"></div>
+
+        <!-- Canvas -->
+        <div class="coloring-canvas-wrapper" id="coloring-canvas-svg"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 4: CURIOSITY MYSTERY WHEEL (WHEEL OF WONDER)
+       ============================================================ -->
+  <div class="modal-overlay" id="wheel-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:650px; padding:24px; text-align:center;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      
+      <h3 style="font-family:var(--font-display); font-size:26px; color:#B27000; margin-bottom:6px;">
+        🎡 Curiosity Wheel of Wonder!
+      </h3>
+      <p style="font-size:15px; color:var(--text-muted); margin-bottom:16px;">
+        Spin the magical wheel to unlock mystery adventures, curious riddles, and bonus stars!
+      </p>
+
+      <div style="display:flex; justify-content:center; margin-bottom:16px;">
+        <canvas id="wheel-canvas" width="340" height="340" style="border-radius:50%; box-shadow:0 12px 32px rgba(0,0,0,0.15);"></canvas>
+      </div>
+
+      <button type="button" class="submit-search-btn" style="margin:0 auto; font-size:18px; padding:14px 36px; background:#FFB800; color:#2C2738;" onclick="window.curiosityWheel.spin()">
+        <span>SPIN THE WHEEL!</span> 🎯
+      </button>
+
+      <div id="wheel-result-card" style="display:none; margin-top:20px; background:var(--bg-main); border:2px dashed var(--primary); border-radius:var(--radius-md); padding:16px;"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 5: KID WONDER ARCADE (FOSSIL DIG, MEMORY MATCH, PIANO)
+       ============================================================ -->
+  <div class="modal-overlay" id="arcade-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:850px; padding:24px;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      
+      <div id="arcade-tabs" class="arcade-grid-tabs"></div>
+      <div id="arcade-stage" style="min-height:400px;"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 6: "WHY?" CURIOSITY WONDER BOX (15 QUESTIONS)
+       ============================================================ -->
+  <div class="modal-overlay" id="wonder-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:880px; padding:24px;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      
+      <div style="text-align:center; margin-bottom:20px;">
+        <h3 style="font-family:var(--font-display); font-size:26px; color:var(--info);">❓ The Curiosity Wonder Box</h3>
+        <p style="font-size:15px; color:var(--text-muted);">Explore 15 curious science questions asked by kids!</p>
+      </div>
+
+      <div id="wonder-cards-grid" class="wonder-box-grid"></div>
+      <div id="wonder-card-detail" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 7: ILLUSTRATED READ-ALONG STORYBOOKS (10 STORIES)
+       ============================================================ -->
+  <div class="modal-overlay" id="story-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:880px; padding:24px;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      
+      <div id="story-list-view"></div>
+      <div id="story-book-view" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 8: KID REWARD STICKER ALBUM
+       ============================================================ -->
+  <div class="modal-overlay" id="sticker-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:850px; padding:24px;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+      
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <h3 style="font-family:var(--font-display); font-size:22px; color:var(--accent);">🏆 My Magical Sticker Album</h3>
+        <div style="display:flex; gap:6px;">
+          <button type="button" class="quick-pill" onclick="window.stickerBook.setScenery('space')">🌌 Space</button>
+          <button type="button" class="quick-pill" onclick="window.stickerBook.setScenery('ocean')">🌊 Ocean</button>
+          <button type="button" class="quick-pill" onclick="window.stickerBook.setScenery('jungle')">🌴 Jungle</button>
+          <button type="button" class="quick-pill" style="color:var(--primary);" onclick="window.stickerBook.clearAlbum()">Clear</button>
+        </div>
+      </div>
+
+      <div class="sticker-album-scenery" id="sticker-scenery-stage"></div>
+      <div class="sticker-dock-tray" id="sticker-dock-tray"></div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       MODAL 9: PARENTAL CONTROLS & DASHBOARD MODAL
+       ============================================================ -->
+  <div class="modal-overlay" id="parent-modal" role="dialog" aria-modal="true">
+    <div class="modal-card" style="max-width:680px; padding:28px;">
+      <button type="button" class="modal-close-btn modal-close-trigger" aria-label="Close modal">&times;</button>
+
+      <!-- View 1: Parent Gate Verification -->
+      <div id="parent-gate-view">
+        <div style="text-align:center; margin-bottom:20px;">
+          <div style="font-size:48px; margin-bottom:8px;">🔒</div>
+          <h3 style="font-family:var(--font-display); font-size:24px; color:var(--text-main);">Parent & Grown-Up Gate</h3>
+          <p style="color:var(--text-muted); font-size:14px;">Please solve the math puzzle or enter your 4-digit PIN to access parental settings.</p>
+        </div>
+
+        <div style="background:var(--bg-main); border:2px solid var(--border-color); border-radius:var(--radius-md); padding:20px; text-align:center; margin-bottom:20px;">
+          <div id="math-question-text" style="font-family:var(--font-display); font-size:20px; font-weight:700; color:var(--secondary); margin-bottom:12px;">
+            What is 7 × 8?
+          </div>
+          <input type="number" id="parent-math-answer" placeholder="Your Answer" style="padding:10px 16px; border:2px solid var(--border-color); border-radius:var(--radius-pill); font-size:16px; text-align:center; width:160px; outline:none; margin-bottom:14px;" />
+          
+          <div style="font-size:12px; color:var(--text-muted); margin:8px 0;">— OR ENTER PIN (Default: 1234) —</div>
+          <input type="password" id="parent-pin-input" maxlength="4" placeholder="4-digit PIN" style="padding:10px 16px; border:2px solid var(--border-color); border-radius:var(--radius-pill); font-size:16px; text-align:center; width:160px; outline:none;" />
+          
+          <div id="parent-gate-error" style="color:var(--primary); font-weight:700; font-size:13px; margin-top:10px; display:none;"></div>
+        </div>
+
+        <button type="button" class="submit-search-btn" style="width:100%; justify-content:center;" onclick="window.parentModal.verifyGate()">
+          <span>Unlock Parental Dashboard</span> 🔓
+        </button>
+      </div>
+
+      <!-- View 2: Parental Dashboard & Settings -->
+      <div id="parent-dash-view" style="display:none;">
+        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:20px; border-bottom:2px solid var(--border-color); padding-bottom:12px;">
+          <h3 style="font-family:var(--font-display); font-size:22px; color:var(--secondary); display:flex; align-items:center; gap:8px;">
+            🛡️ Parental Safety Controls
+          </h3>
+          <span style="font-size:12px; background:var(--success-light); color:var(--success); padding:3px 10px; border-radius:var(--radius-pill); font-weight:700;">Unlocked</span>
+        </div>
+
+        <!-- Strictness Mode -->
+        <div style="margin-bottom:18px;">
+          <label style="font-family:var(--font-display); font-size:15px; font-weight:700; display:block; margin-bottom:6px;">
+            Safe Search Strictness Level:
+          </label>
+          <select id="parent-strictness-select" style="width:100%; padding:10px; border:2px solid var(--border-color); border-radius:var(--radius-sm); font-size:14px; font-family:var(--font-body); font-weight:600; outline:none;">
+            <option value="ultra">🛡️ Ultra Safe (Strict lexical blocklist, no external unverified domains)</option>
+            <option value="guided">🧭 Guided Explorer (Child safe with wider educational flexibility)</option>
+          </select>
+        </div>
+
+        <!-- Screen Time Limiter -->
+        <div style="margin-bottom:18px;">
+          <label style="font-family:var(--font-display); font-size:15px; font-weight:700; display:block; margin-bottom:6px;">
+            Screen Time Session Limit:
+          </label>
+          <select id="parent-screentime-select" style="width:100%; padding:10px; border:2px solid var(--border-color); border-radius:var(--radius-sm); font-size:14px; font-family:var(--font-body); font-weight:600; outline:none;">
+            <option value="15">⏱ 15 Minutes per session</option>
+            <option value="30" selected>⏱ 30 Minutes per session (Recommended)</option>
+            <option value="45">⏱ 45 Minutes per session</option>
+            <option value="60">⏱ 60 Minutes (1 Hour)</option>
+            <option value="0">♾️ Unlimited (No automatic break screen)</option>
+          </select>
+        </div>
+
+        <!-- Custom Blocked Keywords -->
+        <div style="margin-bottom:18px;">
+          <label style="font-family:var(--font-display); font-size:15px; font-weight:700; display:block; margin-bottom:6px;">
+            Custom Blocked Keywords / Topics:
+          </label>
+          <div style="display:flex; gap:8px; margin-bottom:8px;">
+            <input type="text" id="add-blocked-input" placeholder="e.g. scary monsters, horror" style="flex:1; padding:8px 12px; border:2px solid var(--border-color); border-radius:var(--radius-sm); font-size:14px; outline:none;" />
+            <button type="button" class="quick-pill" style="background:var(--primary); color:white; border:none;" onclick="window.parentModal.addTag('blocked')">+ Add Block</button>
+          </div>
+          <div id="custom-blocked-tags" style="display:flex; flex-wrap:wrap; gap:6px; min-height:28px;"></div>
+        </div>
+
+        <!-- Custom Allowed Keywords -->
+        <div style="margin-bottom:18px;">
+          <label style="font-family:var(--font-display); font-size:15px; font-weight:700; display:block; margin-bottom:6px;">
+            Custom Allowed Whitelist (Override):
+          </label>
+          <div style="display:flex; gap:8px; margin-bottom:8px;">
+            <input type="text" id="add-allowed-input" placeholder="e.g. school project, robotics" style="flex:1; padding:8px 12px; border:2px solid var(--border-color); border-radius:var(--radius-sm); font-size:14px; outline:none;" />
+            <button type="button" class="quick-pill" style="background:var(--success); color:white; border:none;" onclick="window.parentModal.addTag('allowed')">+ Add Allow</button>
+          </div>
+          <div id="custom-allowed-tags" style="display:flex; flex-wrap:wrap; gap:6px; min-height:28px;"></div>
+        </div>
+
+        <!-- Change PIN -->
+        <div style="margin-bottom:20px;">
+          <label style="font-family:var(--font-display); font-size:15px; font-weight:700; display:block; margin-bottom:6px;">
+            Update 4-Digit PIN:
+          </label>
+          <input type="password" id="parent-new-pin" maxlength="4" placeholder="Enter new 4-digit PIN (optional)" style="width:100%; padding:8px 12px; border:2px solid var(--border-color); border-radius:var(--radius-sm); font-size:14px; outline:none;" />
+        </div>
+
+        <button type="button" class="submit-search-btn" style="width:100%; justify-content:center; margin-bottom:20px;" onclick="window.parentModal.saveSettings()">
+          <span>Save Changes</span> 💾
+        </button>
+        <div id="settings-save-success" style="display:none; color:var(--success); font-weight:700; text-align:center; font-size:14px; margin-bottom:14px;">Settings saved successfully!</div>
+
+        <!-- Search History & Safety Audit Logs -->
+        <div style="border-top:2px solid var(--border-color); padding-top:14px;">
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:10px;">
+            <label style="font-family:var(--font-display); font-size:15px; font-weight:700;">
+              Recent Search & Safety Audit History:
+            </label>
+            <button type="button" class="quick-pill" style="color:var(--primary); font-size:11px;" onclick="window.parentModal.clearLogs()">Clear History</button>
+          </div>
+          <div id="parent-logs-list" style="max-height:180px; overflow-y:auto; background:var(--bg-main); border:1px solid var(--border-color); border-radius:var(--radius-sm);"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BEDTIME / SCREEN-TIME BREAK OVERLAY
+       ============================================================ -->
+  <div class="bedtime-overlay" id="bedtime-overlay" role="dialog" aria-modal="true">
+    <div class="bedtime-mascot">😴</div>
+    <h2 class="bedtime-title">Time to Take a Break!</h2>
+    <p class="bedtime-text">You've reached your screen-time limit for this session. Rest your eyes, stretch, and play outside!</p>
+    <button type="button" class="submit-search-btn" style="background:#FFD166; color:#2C2738;" onclick="window.parentModal.open()">
+      <span>Parent Unlock</span> 🔒
+    </button>
+  </div>
+
+  <!-- Frontend JavaScript Modules -->
+  <script src="/js/soundManager.js"></script>
+  <script src="/js/speechManager.js"></script>
+  <script src="/js/doodlePad.js"></script>
+  <script src="/js/stickerBook.js"></script>
+  <script src="/js/coloringStudio.js"></script>
+  <script src="/js/interactiveReader.js"></script>
+  <script src="/js/curiosityWheel.js"></script>
+  <script src="/js/kidGames.js"></script>
+  <script src="/js/wonderBox.js"></script>
+  <script src="/js/storyReader.js"></script>
+  <script src="/js/parentModal.js"></script>
+  <script src="/js/app.js"></script>
+
 </body>
 </html>

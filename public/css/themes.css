@@ -1,0 +1,93 @@
+/* ===================================================
+   SAFE SURFING FOR KIDS - DYNAMIC THEMES
+   =================================================== */
+
+/* 1. CANDY FOREST (Default Playful Vibrant) */
+body[data-theme="candy-forest"] {
+  --bg-main: #FFF8FA;
+  --bg-surface: #FFFFFF;
+  --bg-surface-trans: rgba(255, 255, 255, 0.92);
+  --primary: #FF4B72;
+  --primary-hover: #E03358;
+  --primary-light: #FFE6EC;
+  --secondary: #7952FC;
+  --secondary-light: #EFEAFF;
+  --accent: #FFB800;
+  --accent-light: #FFF7E0;
+  --border-color: #F0E6ED;
+  --text-main: #2C2738;
+  --text-muted: #6E687A;
+}
+
+/* 2. COSMIC GALAXY (Deep Space Dark Mode) */
+body[data-theme="cosmic-galaxy"] {
+  --bg-main: #0E0B1F;
+  --bg-surface: #1B1638;
+  --bg-surface-trans: rgba(27, 22, 56, 0.92);
+  --primary: #9D4EDD;
+  --primary-hover: #7B2CBF;
+  --primary-light: #342461;
+  --secondary: #00F0FF;
+  --secondary-light: #164057;
+  --accent: #FF007A;
+  --accent-light: #4A1232;
+  --border-color: #2D2559;
+  --text-main: #F3EEFF;
+  --text-muted: #A59EBE;
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.6);
+}
+
+body[data-theme="cosmic-galaxy"] .cloud {
+  background: rgba(157, 78, 221, 0.15);
+}
+
+body[data-theme="cosmic-galaxy"] .trivia-banner {
+  background: linear-gradient(135deg, #241A4C, #182848);
+  border-color: #9D4EDD;
+}
+
+/* 3. SUNSHINE MEADOW (Warm & Cheerful Nature) */
+body[data-theme="sunshine-meadow"] {
+  --bg-main: #F7FCF4;
+  --bg-surface: #FFFFFF;
+  --bg-surface-trans: rgba(255, 255, 255, 0.92);
+  --primary: #10B981;
+  --primary-hover: #059669;
+  --primary-light: #D1FAE5;
+  --secondary: #F59E0B;
+  --secondary-light: #FEF3C7;
+  --accent: #3B82F6;
+  --accent-light: #DBEAFE;
+  --border-color: #E2EFE0;
+  --text-main: #1F2937;
+  --text-muted: #4B5563;
+}
+
+body[data-theme="sunshine-meadow"] .trivia-banner {
+  background: linear-gradient(135deg, #D1FAE5, #FEF3C7);
+  border-color: #10B981;
+}
+
+/* 4. DEEP OCEAN (Cool Aqua & Underwater Adventure) */
+body[data-theme="deep-ocean"] {
+  --bg-main: #F0F9FF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-trans: rgba(255, 255, 255, 0.92);
+  --primary: #0284C7;
+  --primary-hover: #0369A1;
+  --primary-light: #E0F2FE;
+  --secondary: #14B8A6;
+  --secondary-light: #CCFBF1;
+  --accent: #F43F5E;
+  --accent-light: #FFE4E6;
+  --border-color: #D3EAF8;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+}
+
+body[data-theme="deep-ocean"] .trivia-banner {
+  background: linear-gradient(135deg, #E0F2FE, #CCFBF1);
+  border-color: #0284C7;
+}

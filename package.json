@@ -1,0 +1,28 @@
+{
+  "name": "safe-surfing-for-kids",
+  "version": "2.0.0",
+  "description": "A vibrant YouTube Kids-inspired Safe Search Engine and Discovery Portal for Kids with zero AI API dependencies.",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js",
+    "dev": "node server/app.js",
+    "test": "node test_suite.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "kids-safe-search",
+    "parental-controls",
+    "youtube-kids-alternative",
+    "educational-search",
+    "child-safety"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "compression": "^1.7.4",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
