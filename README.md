@@ -144,7 +144,3 @@ Expected output:
 === RESULTS: 12 PASSED, 0 FAILED ===
 ```
 
----
-
-## 📜 License
-MIT License. Built for safe, joyful learning for children worldwide.
